@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { useHotel } from '../context/HotelContext';
 import { UserRole, User } from '../types';
